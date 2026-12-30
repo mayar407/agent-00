@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>AI‑Powered File Management: Student Builds n8n‑Driven Automation for Google Drive</p>
+            <br>
+            <p>A university student in artificial intelligence has created an end‑to‑end automation that classifies, stores and tracks digital files without human intervention. By coupling the open‑source workflow engine n8n with machine‑learning models, the system sorts incoming documents into appropriate Google Drive folders, logs metadata in Google Sheets, and alerts users via Telegram. The prototype showcases how AI can streamline routine office chores that typically demand manual oversight.</p>
+            <br>
+            <p>The workflow begins with n8n monitoring a designated upload folder. When a new file appears, an AI model analyses its content—text, images or metadata—to assign a category such as “Invoices,” “Project Reports” or “Marketing Assets.” Based on the predicted label, n8n moves the file to a matching Google Drive directory, preserving the original hierarchy while ensuring consistent organization.</p>
+            <br>
+            <p>Simultaneously, the automation extracts key attributes (filename, size, classification, timestamp) and writes them to a Google Sheet that serves as a searchable index. This ledger enables team members to locate files quickly through spreadsheet filters, eliminating the need for manual inventory checks.</p>
+            <br>
+            <p>To keep stakeholders informed, the workflow triggers a Telegram bot that delivers a concise notification each time a file is processed, including its new location and classification. The real‑time alerts reduce uncertainty and allow users to verify that the AI is acting as intended, creating a feedback loop that can be refined over time.</p>
+            <br>
+            <p>"I wanted to see how AI could make everyday file management easier."</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>AI‑Powered File Butler: Student Turns Google Drive Into Self‑Sorting Closet</p>
+            <br>
+            <p>A university AI student has built an automated file management system with n8n, promising to rid the world of the age‑old dilemma of “where did I put that PDF?” The prototype classifies files, shuttles them into Google Drive, logs the details in Google Sheets, and pings a Telegram bot when the job is done. In the grand tradition of “let’s automate the obvious,” the project showcases AI’s capacity to handle the truly mundane.</p>
+            <br>
+            <p>The workflow begins with n8n’s visual editor, where the student wired together a series of nodes that ingest newly uploaded files. An AI model, trained on nothing more exotic than file extensions and a sprinkling of metadata, decides whether a document belongs in “Invoices,” “Research,” or the ever‑mysterious “Misc.” The chosen folder in Google Drive receives the file, as if a digital butler had taken note of the request.</p>
+            <br>
+            <p>Simultaneously, the system writes a one‑line record to Google Sheets, noting the filename, classification, and timestamp. This spreadsheet doubles as the project’s “audit trail,” satisfying anyone who ever wondered whether the AI had indeed moved the file or simply pretended to. The entry is terse, because the AI is too busy being efficient to indulge in prose.</p>
+            <br>
+            <p>When the file lands safely in its new home, a Telegram notification is dispatched to the developer’s phone, confirming that the AI has once again prevented a potential crisis of disorganization. The alert reads like a polite reminder from a well‑trained intern: “File X has been filed under Y.” No fanfare, just the quiet satisfaction of a task completed without human intervention.</p>
+            <br>
+            <p>“I wanted to see how AI could make everyday file management easier.”</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
